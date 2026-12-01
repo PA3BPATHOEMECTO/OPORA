@@ -1,0 +1,18 @@
+{
+  "name": "ОПОРА — Система дня, памяти и ритма",
+  "short_name": "ОПОРА",
+  "description": "Персональная система распорядка дня, фиксации действий, самочувствия и опорной памяти",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F2ED",
+  "theme_color": "#F4F2ED",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
